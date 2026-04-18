@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Bulbasaur",
+    "type": "Grass/Poison",
+    "description": "Bulbasaur is a small, quadruped Pokémon that has blue-green skin with darker blue-green spots. It has red eyes with white pupils and pointed, ear-like structures on top of its head. A pair of small, pointed teeth are visible in the upper jaw when its mouth is open. Each of its thick legs ends with three sharp claws. On its back is a green plant bulb, which grows from a seed planted there at birth. The bulb slowly grows larger as its body grows, and the plant blooms into a large flower on its back when it evolves into Ivysaur."
+  },
+  {
+    "name": "Charmander",
+    "type": "Fire",
+    "description": "Charmander is a bipedal, reptilian Pokémon with a primarily orange body and blue eyes. It has a long tail that ends in a flame. The flame's size and intensity reflect Charmander's emotions and health. If the flame goes out, it is said that Charmander will die."
+  },
+  {
+    "name": "Squirtle",
+    "type": "Water",
+    "description": "Squirtle is a small Pokémon that resembles a light-blue turtle. It has large, round eyes with white pupils, a slightly hooked upper lip, and a long, curled tail. Its shell is brown on top and cream-colored on the bottom. The shell is not only used for protection but also serves as a flotation device and a means of storing water."
+  }
+]

@@ -1,0 +1,17 @@
+---
+title: Welcome
+layout: base.liquid
+---
+
+<div class="container mx-auto">
+  <div class="text-center">
+    <h1>Welcome to the Pokémon World!</h1>
+    <p>Discover your favorite Pokémon and their unique traits.</p>
+  </div>
+
+  <div class="max-w-3xl mx-auto">
+    {% for pokemon in pokemons %}
+      {% include 'pokemon-card.liquid' %}
+    {% endfor %}
+  </div>
+</div>
